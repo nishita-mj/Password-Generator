@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Password Generator</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Password Generator</h2>
+
+  <div class="display">CLICK GENERATE</div>
+
+  <div class="length-box">
+    <p>LENGTH: <span id="lengthValue">16</span></p>
+    <div class="range">
+      <span>4</span>
+      <input type="range" id="length" min="4" max="32" value="16">
+      <span>32</span>
+    </div>
+  </div>
+
+  <p class="setting-title">SETTINGS</p>
+
+  <div class="toggle-box">
+    <span>Include Uppercase</span>
+    <label class="switch">
+      <input type="checkbox" id="uppercase" checked>
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="toggle-box">
+    <span>Include Lowercase</span>
+    <label class="switch">
+      <input type="checkbox" id="lowercase" checked>
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="toggle-box">
+    <span>Include Numbers</span>
+    <label class="switch">
+      <input type="checkbox" id="numbers" checked>
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="toggle-box">
+    <span>Include Symbols</span>
+    <label class="switch">
+      <input type="checkbox" id="symbols">
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <button onclick="generatePassword()">GENERATE PASSWORD</button>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
